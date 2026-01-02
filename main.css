@@ -34,15 +34,15 @@ li {
 .light-theme {
 	--bg: var(--green);
 	--fontColor: var(--black);
-	--btnFontColor: var(--black);
-	--btnBg: var(--white);
+	--btnFontColor: var(--white);
+	--btnBg: var(--black);
 }
 
 .dark-theme {
 	--bg: var(--black);
 	--fontColor: var(--green);
-	--btnFontColor: var(--white);
-	--btnBg: var(--black);
+	--btnFontColor: var(--black);
+	--btnBg: var(--white);
 }
 
 .btn {
