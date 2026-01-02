@@ -19,3 +19,8 @@ li {
 	font-family: monospace;
 }
 
+.light-theme {
+	color: #000000;
+	background: #00ff00;
+}
+
